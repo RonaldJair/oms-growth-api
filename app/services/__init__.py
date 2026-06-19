@@ -1,0 +1,2 @@
+Necesitamos una forma de postulación online ingeresa que cargos están vacantes y registrar la información, 
+Diseñar, Desarrollar e implementar, con la Gerencia de Talento y Cultura un sistema de postulación a nuevas vacantes para FH bolivia
